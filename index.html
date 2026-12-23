@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Landing Page</title>
+</head>
+<body>
+  <h1>Website Setup Successful!</h1>
+  <p>Welcome to my landing page.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+
+<title>TIPPER DON | Official Cricket Community</title>
+<meta name="description" content="Welcome to Tipper Don. Follow cricket analysis, match updates and insights. Join our Telegram community.">
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1149668694609473');
+fbq('track','PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1149668694609473&ev=PageView&noscript=1"/>
+</noscript>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#080808;
+color:#fff;
+font-family:Arial,Helvetica,sans-serif;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+width:400px;
+height:400px;
+background:radial-gradient(circle,rgba(205,157,65,.12),transparent 70%);
+top:5%;
+left:50%;
+transform:translateX(-50%);
+pointer-events:none;
+z-index:-1;
+}
+
+.container{
+width:100%;
+max-width:470px;
+margin:auto;
+padding:22px 20px 28px;
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:35px;
+}
+
+.brand{
+font-size:17px;
+font-weight:900;
+letter-spacing:2px;
+color:#e7c477;
+}
+
+.status{
+font-size:10px;
+color:#d6bd81;
+border:1px solid #564629;
+padding:6px 10px;
+border-radius:30px;
+letter-spacing:1px;
+}
+
+.hero{
+text-align:center;
+padding:29px 18px 25px;
+border:1px solid rgba(210,172,98,.25);
+border-radius:22px;
+background:linear-gradient(145deg,#1b1812,#0d0d0d 65%);
+box-shadow:0 15px 50px rgba(0,0,0,.4);
+}
+
+.logo{
+width:83px;
+height:83px;
+margin:0 auto 19px;
+border-radius:50%;
+border:2px solid #d4ad5c;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(145deg,#3b2b12,#111);
+box-shadow:0 0 25px rgba(215,174,91,.18);
+font-size:25px;
+font-weight:900;
+color:#f1d28e;
+}
+
+.eyebrow{
+font-size:10px;
+letter-spacing:3px;
+color:#c9a65c;
+margin-bottom:10px;
+}
+
+h1{
+font-size:32px;
+letter-spacing:2px;
+color:#f1d18a;
+font-weight:900;
+margin-bottom:12px;
+}
+
+.subtitle{
+font-size:13px;
+color:#b9b9b9;
+line-height:1.7;
+max-width:310px;
+margin:auto;
+}
+
+.join{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+margin-top:23px;
+padding:13px 25px;
+border-radius:9px;
+background:linear-gradient(110deg,#b78a36,#f0d28c,#b78a36);
+color:#15110a;
+font-size:13px;
+font-weight:900;
+letter-spacing:.5px;
+text-decoration:none;
+box-shadow:0 0 18px rgba(218,177,94,.25);
+transition:.25s;
+animation:glow 2.5s infinite;
+}
+
+.join:hover{
+transform:translateY(-2px);
+box-shadow:0 0 27px rgba(218,177,94,.5);
+}
+
+@keyframes glow{
+0%,100%{box-shadow:0 0 12px rgba(218,177,94,.2)}
+50%{box-shadow:0 0 23px rgba(218,177,94,.42)}
+}
+
+.section-title{
+font-size:12px;
+letter-spacing:2px;
+color:#d5b46e;
+margin:30px 0 14px;
+text-align:center;
+}
+
+.info-card{
+background:rgba(255,255,255,.035);
+border:1px solid rgba(255,255,255,.09);
+border-radius:13px;
+padding:17px 15px;
+margin-bottom:10px;
+display:flex;
+align-items:flex-start;
+gap:13px;
+}
+
+.icon{
+width:34px;
+height:34px;
+flex-shrink:0;
+border-radius:9px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:rgba(206,169,91,.12);
+color:#e2c17b;
+font-size:17px;
+}
+
+.info-card h3{
+font-size:13px;
+color:#f0d18d;
+margin-bottom:5px;
+}
+
+.info-card p{
+font-size:11px;
+line-height:1.6;
+color:#aaa;
+}
+
+.bottom-cta{
+margin-top:25px;
+text-align:center;
+padding:20px 12px;
+border-radius:15px;
+border:1px solid rgba(211,172,93,.2);
+background:linear-gradient(140deg,#19150f,#0c0c0c);
+}
+
+.bottom-cta h2{
+font-size:17px;
+color:#e8c779;
+margin-bottom:7px;
+}
+
+.bottom-cta p{
+font-size:11px;
+color:#aaa;
+line-height:1.6;
+}
+[23-12-2026 18:13] X Man: .admin{
+margin-top:24px;
+text-align:center;
+padding:15px 8px;
+border-top:1px solid #26231c;
+border-bottom:1px solid #26231c;
+}
+
+.admin-label{
+font-size:10px;
+color:#777;
+letter-spacing:1.5px;
+margin-bottom:7px;
+}
+
+.admin a{
+font-size:13px;
+font-weight:bold;
+color:#e4c17a;
+text-decoration:none;
+}
+
+.disclaimer{
+font-size:9px;
+line-height:1.7;
+text-align:center;
+color:#686868;
+margin-top:19px;
+}
+
+.footer{
+font-size:9px;
+color:#555;
+text-align:center;
+margin-top:17px;
+letter-spacing:1px;
+}
+
+@media(max-width:360px){
+.container{padding:18px 14px}
+h1{font-size:27px}
+.hero{padding:25px 13px}
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+<header class="top">
+<div class="brand">TIPPER DON</div>
+<div class="status">● OFFICIAL COMMUNITY</div>
+</header>
+
+<section class="hero">
+
+<div class="logo">TD</div>
+
+<div class="eyebrow">WELCOME TO THE COMMUNITY</div>
+
+<h1>TIPPER DON</h1>
+
+<p class="subtitle">
+Your destination for cricket analysis, match insights
+and regular cricket updates.
+</p>
+
+<a class="join subscribe-btn" href="https://t.me/+JoHvNTi2QDM1MzI1">
+✈ JOIN TELEGRAM
+</a>
+
+</section>
+
+<div class="section-title">WHAT YOU WILL FIND HERE</div>
+
+<section>
+
+<div class="info-card">
+<div class="icon">🏏</div>
+<div>
+<h3>Cricket Analysis</h3>
+<p>Match-related insights, team information and cricket discussions.</p>
+</div>
+</div>
+
+<div class="info-card">
+<div class="icon">📊</div>
+<div>
+<h3>Match Updates</h3>
+<p>Stay informed with match updates, team news and important information.</p>
+</div>
+</div>
+
+<div class="info-card">
+<div class="icon">🎯</div>
+<div>
+<h3>Cricket Insights</h3>
+<p>Follow cricket-focused observations and analytical discussions.</p>
+</div>
+</div>
+
+<div class="info-card">
+<div class="icon">👥</div>
+<div>
+<h3>Community</h3>
+<p>Connect with cricket enthusiasts and stay updated in one place.</p>
+</div>
+</div>
+
+</section>
+
+<section class="bottom-cta">
+
+<h2>Ready to Join?</h2>
+
+<p>Join the Tipper Don Telegram community<br>
+and stay connected with cricket updates.</p>
+
+<a class="join subscribe-btn" href="https://t.me/+JoHvNTi2QDM1MzI1">
+✈ JOIN COMMUNITY
+</a>
+
+</section>
+
+<div class="admin">
+<div class="admin-label">ADVERTISEMENT MANAGEMENT</div>
+<a href="https://t.me/selix_owner" target="_blank" rel="noopener">
+@selix_owner
+</a>
+</div>
+
+<p class="disclaimer">
+Disclaimer: This channel shares cricket-related information
+and opinions for informational purposes only.
+No outcome or result is guaranteed.
+</p>
+
+<div class="footer">
+© 2026 TIPPER DON · ALL RIGHTS RESERVED
+</div>
+
+</main>
+
+<script>
+document.querySelectorAll('.subscribe-btn').forEach(function(button){
+
+button.addEventListener('click',function(event){
+
+event.preventDefault();
+
+var destination=this.href;
+
+if(typeof fbq==='function'){
+fbq('track','Subscribe');
+}
+
+setTimeout(function(){
+window.location.href=destination;
+},500);
+
+});
+
+});
+</script>
+
+</body>
+</html>
